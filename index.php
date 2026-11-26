@@ -18,7 +18,7 @@ $exp      = $profile['experience'] ?? [];
 $edu      = $profile['education']  ?? [];
 $social   = $profile['social']     ?? [];
 
-$name     = htmlspecialchars($profile['name']     ?? 'Shyam Milan Yadav', ENT_QUOTES);
+$name     = htmlspecialchars($profile['name']     ?? 'Shyam Yadav', ENT_QUOTES);
 $title    = htmlspecialchars($profile['title']    ?? 'Senior Software Developer', ENT_QUOTES);
 $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgniter', ENT_QUOTES);
 
@@ -45,7 +45,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
   <meta name="google-site-verification" content="Asf78nG5x2ZJLANKYRK4mnwIOs3YiEcl31L-MPmMvso" />
 
   <meta name="robots" content="index, follow">
-  <meta name="author" content="Shyam Milan Yadav">
+  <meta name="author" content="Shyam Yadav">
   <link rel="canonical" href="https://shyam961677-techshyam.vercel.app/">
 
   <meta property="og:type" content="website">
@@ -54,7 +54,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
   <meta property="og:image" content="https://shyam961677-techshyam.vercel.app/assets/images/uploads/profile_1792148754_85c4c506.png">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Shyam Milan Yadav | PHP & Laravel Developer">
+  <meta name="twitter:title" content="Shyam Yadav | PHP & Laravel Developer">
   <meta name="twitter:description" content="Backend developer specializing in PHP, Laravel and API integrations.">
 
   <link rel="shortcut icon" href="assets/images/fav.png" type="image/x-icon">
@@ -67,7 +67,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Shyam Milan Yadav",
+      "name": "Shyam Yadav",
       "url": "https://shyam961677-techshyam.vercel.app/",
       "jobTitle": "PHP and Laravel Developer",
       "address": {
@@ -2562,7 +2562,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
           <!-- Name -->
           <h1 class="hero-name rv d2">
             <?php
-            $parts = explode(' ', $profile['name'] ?? 'Shyam Milan Yadav');
+            $parts = explode(' ', $profile['name'] ?? 'Shyam Yadav');
             $last  = array_pop($parts);
             echo implode(' ', $parts) . '<br><span class="grd">' . htmlspecialchars($last, ENT_QUOTES) . '</span>';
             ?>

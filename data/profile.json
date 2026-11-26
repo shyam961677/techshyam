@@ -1,5 +1,5 @@
 {
-    "name": "Shyam Milan Yadav",
+    "name": "Shyam Yadav",
     "title": "Senior Software Developer",
     "subtitle": "PHP | Laravel | CodeIgniter",
     "tagline": "Software Developer with 4+ years of experience building and maintaining web applications using Core PHP, Laravel, and CodeIgniter. Delivered ERP, CMS, education, healthcare, and fintech solutions — including role-based dashboards, REST API integrations, payment and SMS gateways, and secure authentication.",
@@ -58,9 +58,9 @@
         "linkedin": "https://www.linkedin.com/in/shyam-yadav-371420221/"
     },
     "seo": {
-        "meta_title": "Shyam Milan Yadav | Senior Software Developer",
+        "meta_title": "Shyam Yadav | Shyam Milan Yadav – PHP & Laravel Developer",
         "meta_description": "Senior PHP Developer with 4+ years building ERP, CMS, healthcare, fintech web applications using Laravel, CodeIgniter.",
-        "meta_keywords": "php, php developer, laravel, codeigniter, senior software developer, shyam yadav, noida, shyam milan yadav",
-        "og_image": "assets/images/profile_1792148754_85c4c506.png"
+        "meta_keywords": "php, php developer, laravel, codeigniter, senior software developer, shyam yadav, noida, shyam milan yadav, shyamyadav, shyammilanyadav, shyammilan, shyam milan",
+        "og_image": "assets/images/uploads/profile_1792148754_85c4c506.png"
     }
 }
