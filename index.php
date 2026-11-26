@@ -29,15 +29,65 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem('techshyam-theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('techshyam-theme') || 'dark'
+    } catch (e) {
+      document.documentElement.dataset.theme = 'dark'
+    }
+  </script>
   <title><?= e($seo['meta_title'] ?? "$name | $title") ?></title>
   <meta name="description" content="<?= e($seo['meta_description'] ?? '') ?>">
   <meta name="keywords" content="<?= e($seo['meta_keywords']    ?? '') ?>">
   <meta property="og:title" content="<?= e($seo['meta_title'] ?? '') ?>">
   <meta property="og:description" content="<?= e($seo['meta_description'] ?? '') ?>">
+
+  <meta name="google-site-verification" content="Asf78nG5x2ZJLANKYRK4mnwIOs3YiEcl31L-MPmMvso" />
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Shyam Milan Yadav">
+  <link rel="canonical" href="https://shyam961677-techshyam.vercel.app/">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:url" content="https://shyam961677-techshyam.vercel.app/">
+  <meta property="og:image" content="https://shyam961677-techshyam.vercel.app/assets/images/uploads/profile_1792148754_85c4c506.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shyam Milan Yadav | PHP & Laravel Developer">
+  <meta name="twitter:description" content="Backend developer specializing in PHP, Laravel and API integrations.">
+
   <link rel="shortcut icon" href="assets/images/fav.png" type="image/x-icon">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shyam Milan Yadav",
+      "url": "https://shyam961677-techshyam.vercel.app/",
+      "jobTitle": "PHP and Laravel Developer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Noida",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "knowsAbout": [
+        "PHP",
+        "Laravel",
+        "CodeIgniter",
+        "MySQL",
+        "PostgreSQL",
+        "REST API Development",
+        "Backend Development"
+      ]
+    }
+  </script>
+
 
   <style>
     /* ════════════════════════════════════════════════════
@@ -67,41 +117,145 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       --font: 'Inter', sans-serif;
       --mono: 'JetBrains Mono', monospace;
     }
+
     :root[data-theme="light"] {
-      color-scheme:light; --bg:#f7f8fc; --bg2:#eef1f7; --bg3:#e5e9f1;
-      --card:#fff; --card2:#f8f9fd; --bdr:rgba(79,70,229,.15); --bdr2:rgba(23,32,51,.1);
-      --txt:#182033; --txt2:#536078; --txt3:#637089; --white:#182033; --p-lt:#5145d8;
-      --ac:#0786a6; --ok:#168548;
+      color-scheme: light;
+      --bg: #f7f8fc;
+      --bg2: #eef1f7;
+      --bg3: #e5e9f1;
+      --card: #fff;
+      --card2: #f8f9fd;
+      --bdr: rgba(79, 70, 229, .15);
+      --bdr2: rgba(23, 32, 51, .1);
+      --txt: #182033;
+      --txt2: #536078;
+      --txt3: #637089;
+      --white: #182033;
+      --p-lt: #5145d8;
+      --ac: #0786a6;
+      --ok: #168548;
     }
-    :root[data-theme="light"] body { background:var(--bg); }
-    :root[data-theme="light"] .sidenav { background:linear-gradient(180deg,#fff,#f8f9fd); border-color:#e1e5ee; box-shadow:8px 0 32px rgba(31,41,69,.06) }
-    :root[data-theme="light"] .sn-item { color:#68758d }
+
+    :root[data-theme="light"] body {
+      background: var(--bg);
+    }
+
+    :root[data-theme="light"] .sidenav {
+      background: linear-gradient(180deg, #fff, #f8f9fd);
+      border-color: #e1e5ee;
+      box-shadow: 8px 0 32px rgba(31, 41, 69, .06)
+    }
+
+    :root[data-theme="light"] .sn-item {
+      color: #68758d
+    }
+
     :root[data-theme="light"] .sn-item:hover,
-    :root[data-theme="light"] .sn-item.active { color:#5145d8; background:rgba(81,69,216,.08); border-color:rgba(81,69,216,.14) }
-    :root[data-theme="light"] .sn-item.active { box-shadow:inset 0 0 18px rgba(81,69,216,.04) }
-    :root[data-theme="light"] .sn-item.active::before { background:linear-gradient(180deg,#6558e8,#0796b2) }
-    :root[data-theme="light"] .sn-soc { color:#69758b }
-    :root[data-theme="light"] .sn-soc:hover { color:#5145d8; background:rgba(81,69,216,.07); border-color:rgba(81,69,216,.14) }
-    :root[data-theme="light"] .sn-social::before { background:#dfe4ed }
-    :root[data-theme="light"] .sn-tip { color:#263149; background:#fff; border-color:#e0e5ee; box-shadow:0 8px 24px rgba(31,41,69,.12) }
-    :root[data-theme="light"] .topbar { background:rgba(255,255,255,.94); border-color:#e1e5ee }
-    :root[data-theme="light"] .mobile-theme { color:#5145d8; background:#fff; border-color:#dce2ec }
-    :root[data-theme="light"] .mob-menu { background:rgba(248,249,253,.98) }
-    :root[data-theme="light"] .mob-item { color:#354158 }
-    :root[data-theme="light"] .hero-name .grd { background-image:linear-gradient(120deg,#5145d8,#087f9c 58%,#168548) }
-    :root[data-theme="light"] .hero-stats { background:rgba(255,255,255,.82); border-color:var(--bdr); box-shadow:0 14px 38px rgba(31,41,69,.06) }
-    :root[data-theme="light"] .stat-n { background-image:linear-gradient(135deg,#263149,#5145d8) }
-    :root[data-theme="light"] .hero-chip { background:rgba(255,255,255,.8); border-color:rgba(23,32,51,.1); color:#46536b }
+    :root[data-theme="light"] .sn-item.active {
+      color: #5145d8;
+      background: rgba(81, 69, 216, .08);
+      border-color: rgba(81, 69, 216, .14)
+    }
+
+    :root[data-theme="light"] .sn-item.active {
+      box-shadow: inset 0 0 18px rgba(81, 69, 216, .04)
+    }
+
+    :root[data-theme="light"] .sn-item.active::before {
+      background: linear-gradient(180deg, #6558e8, #0796b2)
+    }
+
+    :root[data-theme="light"] .sn-soc {
+      color: #69758b
+    }
+
+    :root[data-theme="light"] .sn-soc:hover {
+      color: #5145d8;
+      background: rgba(81, 69, 216, .07);
+      border-color: rgba(81, 69, 216, .14)
+    }
+
+    :root[data-theme="light"] .sn-social::before {
+      background: #dfe4ed
+    }
+
+    :root[data-theme="light"] .sn-tip {
+      color: #263149;
+      background: #fff;
+      border-color: #e0e5ee;
+      box-shadow: 0 8px 24px rgba(31, 41, 69, .12)
+    }
+
+    :root[data-theme="light"] .topbar {
+      background: rgba(255, 255, 255, .94);
+      border-color: #e1e5ee
+    }
+
+    :root[data-theme="light"] .mobile-theme {
+      color: #5145d8;
+      background: #fff;
+      border-color: #dce2ec
+    }
+
+    :root[data-theme="light"] .mob-menu {
+      background: rgba(248, 249, 253, .98)
+    }
+
+    :root[data-theme="light"] .mob-item {
+      color: #354158
+    }
+
+    :root[data-theme="light"] .hero-name .grd {
+      background-image: linear-gradient(120deg, #5145d8, #087f9c 58%, #168548)
+    }
+
+    :root[data-theme="light"] .hero-stats {
+      background: rgba(255, 255, 255, .82);
+      border-color: var(--bdr);
+      box-shadow: 0 14px 38px rgba(31, 41, 69, .06)
+    }
+
+    :root[data-theme="light"] .stat-n {
+      background-image: linear-gradient(135deg, #263149, #5145d8)
+    }
+
+    :root[data-theme="light"] .hero-chip {
+      background: rgba(255, 255, 255, .8);
+      border-color: rgba(23, 32, 51, .1);
+      color: #46536b
+    }
+
     :root[data-theme="light"] .hero-chip.php,
     :root[data-theme="light"] .hero-chip.larv,
     :root[data-theme="light"] .hero-chip.ci,
     :root[data-theme="light"] .hero-chip.db,
-    :root[data-theme="light"] .hero-chip.api { color:#46536b }
-    :root[data-theme="light"] .sec-tag { color:#5145d8; background:rgba(81,69,216,.07); border-color:rgba(81,69,216,.16) }
-    :root[data-theme="light"] .proj-link { color:#5145d8 }
-    :root[data-theme="light"] .fi { background:#fff; border-color:#d9dfeb; color:var(--txt) }
-    :root[data-theme="light"] .fi::placeholder { color:#8b96aa }
-    :root[data-theme="light"] .ci-ico { color:#5145d8 }
+    :root[data-theme="light"] .hero-chip.api {
+      color: #46536b
+    }
+
+    :root[data-theme="light"] .sec-tag {
+      color: #5145d8;
+      background: rgba(81, 69, 216, .07);
+      border-color: rgba(81, 69, 216, .16)
+    }
+
+    :root[data-theme="light"] .proj-link {
+      color: #5145d8
+    }
+
+    :root[data-theme="light"] .fi {
+      background: #fff;
+      border-color: #d9dfeb;
+      color: var(--txt)
+    }
+
+    :root[data-theme="light"] .fi::placeholder {
+      color: #8b96aa
+    }
+
+    :root[data-theme="light"] .ci-ico {
+      color: #5145d8
+    }
 
     /* ════════════════════════════════════════════════════
    RESET
@@ -1743,33 +1897,77 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       transition: background .3s ease, color .3s ease
     }
 
-    .sn-theme { background:transparent; cursor:pointer; padding:0; font:inherit }
-    .sn-theme i { color:var(--ac2) }
-    .mobile-theme { width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:rgba(99,102,241,.1);border:1px solid var(--bdr);color:var(--txt);font-size:1.05rem;cursor:pointer }
-    :root[data-theme="light"] body { color-scheme:light }
-    :root[data-theme="light"] .fi { background:rgba(255,255,255,.75); border-color:rgba(23,32,51,.14); color:var(--txt) }
-    :root[data-theme="light"] .map-wrap iframe { filter:none }
-    :root[data-theme="light"] #contact .ci-row, :root[data-theme="light"] #contact .fc { box-shadow:0 14px 40px rgba(31,41,69,.06) }
+    .sn-theme {
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      font: inherit
+    }
+
+    .sn-theme i {
+      color: var(--ac2)
+    }
+
+    .mobile-theme {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, .1);
+      border: 1px solid var(--bdr);
+      color: var(--txt);
+      font-size: 1.05rem;
+      cursor: pointer
+    }
+
+    :root[data-theme="light"] body {
+      color-scheme: light
+    }
+
+    :root[data-theme="light"] .fi {
+      background: rgba(255, 255, 255, .75);
+      border-color: rgba(23, 32, 51, .14);
+      color: var(--txt)
+    }
+
+    :root[data-theme="light"] .map-wrap iframe {
+      filter: none
+    }
+
+    :root[data-theme="light"] #contact .ci-row,
+    :root[data-theme="light"] #contact .fc {
+      box-shadow: 0 14px 40px rgba(31, 41, 69, .06)
+    }
+
     .contact-info-panel {
-      padding:18px;
-      border:1px solid var(--bdr);
-      border-radius:18px;
-      background:var(--card);
-      box-shadow:0 18px 48px rgba(0,0,0,.1)
+      padding: 18px;
+      border: 1px solid var(--bdr);
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, .1)
     }
+
     :root[data-theme="light"] .contact-info-panel {
-      background:#fff;
-      border-color:rgba(79,70,229,.1);
-      box-shadow:0 18px 48px rgba(31,41,69,.07)
+      background: #fff;
+      border-color: rgba(79, 70, 229, .1);
+      box-shadow: 0 18px 48px rgba(31, 41, 69, .07)
     }
-    :root[data-theme="light"] .contact-info-panel .ci-row { background:#f8f9fd; box-shadow:none }
-    #contact .sec-sub { max-width:600px }
+
+    :root[data-theme="light"] .contact-info-panel .ci-row {
+      background: #f8f9fd;
+      box-shadow: none
+    }
+
+    #contact .sec-sub {
+      max-width: 600px
+    }
 
     .contact-wrap {
       display: grid;
-      grid-template-columns: minmax(260px,.88fr) minmax(0,1.4fr);
-      align-items:stretch;
-      gap: clamp(20px,3vw,36px);
+      grid-template-columns: minmax(260px, .88fr) minmax(0, 1.4fr);
+      align-items: stretch;
+      gap: clamp(20px, 3vw, 36px);
       margin-top: 38px
     }
 
@@ -1791,11 +1989,36 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       transition: all var(--tr);
     }
 
-    .ci-row > div:last-child { min-width:0 }
-    .ci-link { text-decoration:none; color:inherit; margin:0; flex:initial }
-    .ci-link::after { content:'↗'; margin-left:auto; color:var(--txt3); font-size:.9rem; transition:transform .2s,color .2s }
-    .ci-link:hover::after { color:var(--p-lt); transform:translate(2px,-2px) }
-    .ci-row .ci-value { display:block; overflow-wrap:anywhere; font-size:.85rem; color:var(--txt) }
+    .ci-row>div:last-child {
+      min-width: 0
+    }
+
+    .ci-link {
+      text-decoration: none;
+      color: inherit;
+      margin: 0;
+      flex: initial
+    }
+
+    .ci-link::after {
+      content: '↗';
+      margin-left: auto;
+      color: var(--txt3);
+      font-size: .9rem;
+      transition: transform .2s, color .2s
+    }
+
+    .ci-link:hover::after {
+      color: var(--p-lt);
+      transform: translate(2px, -2px)
+    }
+
+    .ci-row .ci-value {
+      display: block;
+      overflow-wrap: anywhere;
+      font-size: .85rem;
+      color: var(--txt)
+    }
 
     .ci-row:hover {
       border-color: rgba(99, 102, 241, .35);
@@ -1835,17 +2058,71 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       background: var(--card);
       border: 1px solid var(--bdr);
       border-radius: 18px;
-      padding: clamp(22px,3vw,34px);
-      box-shadow:0 18px 48px rgba(0,0,0,.12)
+      padding: clamp(22px, 3vw, 34px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, .12)
     }
 
-    .fc-head { display:flex; align-items:flex-start; justify-content:space-between; gap:20px; margin-bottom:24px }
-    .fc-title { color:var(--white); font-size:1.15rem; font-weight:750; letter-spacing:-.03em; margin:0 0 5px }
-    .fc-copy { color:var(--txt2); font-size:.82rem; line-height:1.65; margin:0 }
-    .fc-mark { width:40px;height:40px; flex:none;display:grid;place-items:center;border:1px solid var(--bdr);border-radius:12px;background:rgba(99,102,241,.1);color:var(--p-lt) }
-    .contact-availability { display:inline-flex; align-items:center; gap:8px; margin-top:17px; padding:8px 11px; border:1px solid rgba(34,197,94,.22); border-radius:999px; background:rgba(34,197,94,.07); color:var(--txt2); font-size:.74rem; font-weight:600 }
-    .contact-availability::before { content:''; width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.12) }
-    :root[data-theme="light"] #contact .fc { box-shadow:0 18px 48px rgba(31,41,69,.08) }
+    .fc-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 24px
+    }
+
+    .fc-title {
+      color: var(--white);
+      font-size: 1.15rem;
+      font-weight: 750;
+      letter-spacing: -.03em;
+      margin: 0 0 5px
+    }
+
+    .fc-copy {
+      color: var(--txt2);
+      font-size: .82rem;
+      line-height: 1.65;
+      margin: 0
+    }
+
+    .fc-mark {
+      width: 40px;
+      height: 40px;
+      flex: none;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--bdr);
+      border-radius: 12px;
+      background: rgba(99, 102, 241, .1);
+      color: var(--p-lt)
+    }
+
+    .contact-availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 17px;
+      padding: 8px 11px;
+      border: 1px solid rgba(34, 197, 94, .22);
+      border-radius: 999px;
+      background: rgba(34, 197, 94, .07);
+      color: var(--txt2);
+      font-size: .74rem;
+      font-weight: 600
+    }
+
+    .contact-availability::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, .12)
+    }
+
+    :root[data-theme="light"] #contact .fc {
+      box-shadow: 0 18px 48px rgba(31, 41, 69, .08)
+    }
 
     .frow {
       display: grid;
@@ -1866,7 +2143,16 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       text-transform: uppercase;
       letter-spacing: .05em
     }
-    .optional-label { display:inline; margin-left:5px; color:var(--txt3); font-size:.65rem; font-weight:500; text-transform:none; letter-spacing:0 }
+
+    .optional-label {
+      display: inline;
+      margin-left: 5px;
+      color: var(--txt3);
+      font-size: .65rem;
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0
+    }
 
     .fi {
       width: 100%;
@@ -1965,14 +2251,22 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
     .map-wrap iframe {
       display: block;
       width: 100%;
-      height:190px;
+      height: 190px;
       border: 0;
       filter: invert(90%) hue-rotate(180deg)
     }
 
-    :root[data-theme="light"] #contact { background:radial-gradient(ellipse at 12% 8%,rgba(99,102,241,.11),transparent 38%),var(--bg2) }
-    :root[data-theme="light"] .toast.ok { color:#15803d }
-    :root[data-theme="light"] .toast.err { color:#b91c1c }
+    :root[data-theme="light"] #contact {
+      background: radial-gradient(ellipse at 12% 8%, rgba(99, 102, 241, .11), transparent 38%), var(--bg2)
+    }
+
+    :root[data-theme="light"] .toast.ok {
+      color: #15803d
+    }
+
+    :root[data-theme="light"] .toast.err {
+      color: #b91c1c
+    }
 
     /* ════════════════════════════════════════════════════
    FOOTER
@@ -2149,7 +2443,9 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
         grid-template-columns: 1fr
       }
 
-      .fc-head { margin-bottom:20px }
+      .fc-head {
+        margin-bottom: 20px
+      }
 
       .about-meta {
         grid-template-columns: 1fr
@@ -2611,6 +2907,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
     (function() {
       const root = document.documentElement;
       const toggles = document.querySelectorAll('[data-theme-toggle]');
+
       function applyTheme(theme) {
         const light = theme === 'light';
         root.dataset.theme = light ? 'light' : 'dark';
@@ -2622,12 +2919,16 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
         });
       }
       let savedTheme = 'dark';
-      try { savedTheme = localStorage.getItem('techshyam-theme') || 'dark'; } catch (error) {}
+      try {
+        savedTheme = localStorage.getItem('techshyam-theme') || 'dark';
+      } catch (error) {}
       applyTheme(savedTheme);
       toggles.forEach(button => button.addEventListener('click', () => {
         const nextTheme = root.dataset.theme === 'light' ? 'dark' : 'light';
         applyTheme(nextTheme);
-        try { localStorage.setItem('techshyam-theme', nextTheme); } catch (error) {}
+        try {
+          localStorage.setItem('techshyam-theme', nextTheme);
+        } catch (error) {}
       }));
     })();
 

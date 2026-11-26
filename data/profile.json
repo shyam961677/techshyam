@@ -8,8 +8,8 @@
     "phone1": "+91 9616776594",
     "phone2": "",
     "address": "Sector 59, Noida, Uttar Pradesh, India",
-    "photo": "assets/images/shyam1.jpg",
-    "photo2": "assets/images/shyam.jpg",
+    "photo": "assets/images/uploads/profile_1792148754_85c4c506.png",
+    "photo2": "assets/images/uploads/profile2_1792149931_972bb5e9.png",
     "resume": "assets/shyam_resume.pdf",
     "education": {
         "degree": "Bachelor of Computer Applications (BCA)",
@@ -52,16 +52,15 @@
         }
     ],
     "social": {
-        "linkedin": "https://www.linkedin.com/in/shyam-yadav-371420221/",
-        "github": "",
-        "twitter": "https://twitter.com/shyam_9616",
+        "facebook": "https://www.facebook.com/shyammilan.yadav.50/",
         "instagram": "https://www.instagram.com/mr.shyam_97/",
-        "facebook": "https://www.facebook.com/shyammilan.yadav.50/"
+        "twitter": "https://twitter.com/shyam_9616",
+        "linkedin": "https://www.linkedin.com/in/shyam-yadav-371420221/"
     },
     "seo": {
         "meta_title": "Shyam Milan Yadav | Senior Software Developer",
         "meta_description": "Senior PHP Developer with 4+ years building ERP, CMS, healthcare, fintech web applications using Laravel, CodeIgniter.",
-        "meta_keywords": "php developer, laravel, codeigniter, senior software developer, shyam yadav, noida",
-        "og_image": "assets/images/shyam1.jpg"
+        "meta_keywords": "php, php developer, laravel, codeigniter, senior software developer, shyam yadav, noida, shyam milan yadav",
+        "og_image": "assets/images/profile_1792148754_85c4c506.png"
     }
 }
