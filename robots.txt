@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shyam961677-techshyam.vercel.app/sitemap.xml
+Sitemap: https://shyamyadav.vercel.app/sitemap.xml
 

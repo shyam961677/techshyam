@@ -19,7 +19,7 @@ function createConfiguredMailer(): PHPMailer|false
     $mailer->SMTPSecure = getenv('SMTP_SECURE') ?: 'tls';
     $mailer->Port = (int)(getenv('SMTP_PORT') ?: 587);
     $mailer->CharSet = 'UTF-8';
-    $mailer->setFrom(getenv('SMTP_FROM_EMAIL') ?: $username, getenv('SMTP_FROM_NAME') ?: 'TechShyam');
+    $mailer->setFrom(getenv('SMTP_FROM_EMAIL') ?: $username, getenv('SMTP_FROM_NAME') ?: 'shyamyadav');
 
     return $mailer;
 }
@@ -54,7 +54,7 @@ function responseMail(string $to, string $name): bool
     $safeName = htmlspecialchars($name, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     $mailer->addAddress($to, $name);
     $mailer->isHTML(true);
-    $mailer->Subject = 'Thanks for contacting TechShyam';
+    $mailer->Subject = 'Thanks for contacting shyamyadav';
     $mailer->Body = 'Hi ' . $safeName . ',<br><br>Thanks for getting in touch. I will respond as soon as possible.';
     $mailer->AltBody = 'Hi ' . $name . ', thanks for getting in touch. I will respond as soon as possible.';
 
@@ -70,7 +70,7 @@ function sendTestMail(string $to): bool
 
     $mailer->addAddress($to);
     $mailer->isHTML(false);
-    $mailer->Subject = 'TechShyam SMTP test';
+    $mailer->Subject = 'shyamyadav SMTP test';
     $mailer->Body = 'SMTP settings are working. Sent at ' . date('Y-m-d H:i:s');
 
     return $mailer->send();

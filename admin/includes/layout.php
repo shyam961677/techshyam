@@ -40,7 +40,7 @@ $pendingComments = count(array_filter(readJson('comments.json') ?? [], fn($c) =>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>try{document.documentElement.dataset.theme=localStorage.getItem('techshyam-theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
     <meta name="csrf-token" content="<?= e(csrfToken()) ?>">
-    <title><?= e($pageTitle ?? 'Admin') ?> — TechShyam Admin</title>
+    <title><?= e($pageTitle ?? 'Admin') ?> — shyamyadav Admin</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <style>
@@ -408,7 +408,7 @@ $pendingComments = count(array_filter(readJson('comments.json') ?? [], fn($c) =>
 <aside class="sidebar" id="sidebar">
     <div class="sidebar-brand">
         <div class="brand-icon"><i class="bi bi-shield-fill-check"></i></div>
-        <span>TechShyam</span>
+        <span>shyamyadav</span>
     </div>
     <nav class="sidebar-nav">
         <?php foreach ($navItems as $item): ?>

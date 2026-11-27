@@ -14,7 +14,7 @@ services:
       SMTP_USERNAME: ${SMTP_USERNAME:-}
       SMTP_PASSWORD: ${SMTP_PASSWORD:-}
       SMTP_FROM_EMAIL: ${SMTP_FROM_EMAIL:-}
-      SMTP_FROM_NAME: ${SMTP_FROM_NAME:-TechShyam}
+      SMTP_FROM_NAME: ${SMTP_FROM_NAME:-shyamyadav}
       CONTACT_EMAIL: ${CONTACT_EMAIL:-}
     depends_on:
       - redis

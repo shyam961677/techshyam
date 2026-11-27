@@ -46,12 +46,12 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
 
   <meta name="robots" content="index, follow">
   <meta name="author" content="Shyam Yadav">
-  <link rel="canonical" href="https://shyam961677-techshyam.vercel.app/">
+  <link rel="canonical" href="https://shyamyadav.vercel.app/">
 
   <meta property="og:type" content="website">
 
-  <meta property="og:url" content="https://shyam961677-techshyam.vercel.app/">
-  <meta property="og:image" content="https://shyam961677-techshyam.vercel.app/assets/images/uploads/profile_1792148754_85c4c506.png">
+  <meta property="og:url" content="https://shyamyadav.vercel.app/">
+  <meta property="og:image" content="https://shyamyadav.vercel.app/assets/images/uploads/shyamyadav.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shyam Yadav | PHP & Laravel Developer">
@@ -68,7 +68,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Shyam Yadav",
-      "url": "https://shyam961677-techshyam.vercel.app/",
+      "url": "https://shyamyadav.vercel.app/",
       "jobTitle": "PHP and Laravel Developer",
       "address": {
         "@type": "PostalAddress",
@@ -2495,7 +2495,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
 
   <!-- ── Side Nav ──────────────────────────────────────────── -->
   <nav class="sidenav">
-    <a href="<?= e($appBasePath . '/home') ?>" class="sn-logo" aria-label="TechShyam home">SY</a>
+    <a href="<?= e($appBasePath . '/home') ?>" class="sn-logo" aria-label="Shyam Yadav home">SY</a>
     <ul class="sn-links">
       <?php
       $navs = [

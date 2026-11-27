@@ -32,7 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>try{document.documentElement.dataset.theme=localStorage.getItem('techshyam-theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
-    <title>Admin Login — TechShyam</title>
+    <title>Admin Login — shyamyadav</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <style>
@@ -409,14 +409,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
     <button type="button" class="login-theme" data-theme-toggle aria-label="Switch to bright mode" aria-pressed="false"><i class="bi bi-sun-fill" aria-hidden="true"></i><span>Bright mode</span></button>
     <main class="login-shell">
-        <section class="brand-panel" aria-label="TechShyam administration">
-            <div class="brand"><span class="brand-mark"><i class="bi bi-layers-fill" aria-hidden="true"></i></span> TechShyam</div>
+        <section class="brand-panel" aria-label="shyamyadav administration">
+            <div class="brand"><span class="brand-mark"><i class="bi bi-layers-fill" aria-hidden="true"></i></span> shyamyadav</div>
             <div class="brand-copy">
                 <span class="eyebrow">Admin workspace</span>
                 <h1>Your work,<br>all in one place.</h1>
                 <p>Manage your portfolio, publish updates, and keep everything running smoothly.</p>
             </div>
-            <div class="brand-footer">© <?= date('Y') ?> TechShyam</div>
+            <div class="brand-footer">© <?= date('Y') ?> shyamyadav</div>
         </section>
         <section class="form-panel">
             <div class="form-heading">

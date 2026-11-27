@@ -63,7 +63,7 @@ include __DIR__ . '/includes/layout.php';
       <div id="previewTitle" style="color:#1a0dab;font-size:1rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">
         <?= e($seo['meta_title'] ?? 'Page Title') ?>
       </div>
-      <div style="color:#006621;font-size:0.78rem;margin:2px 0">https://shyam961677-techshyam.vercel.app/</div>
+      <div style="color:#006621;font-size:0.78rem;margin:2px 0">https://shyamyadav.vercel.app/</div>
       <div id="previewDesc" style="color:#545454;font-size:0.82rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">
         <?= e($seo['meta_description'] ?? 'Page description will appear here…') ?>
       </div>
@@ -77,7 +77,7 @@ include __DIR__ . '/includes/layout.php';
         <div style="height:80px;background:#0d47a1;display:flex;align-items:center;justify-content:center"><i class="bi bi-image" style="color:#fff;font-size:1.5rem"></i></div>
       <?php endif; ?>
       <div style="padding:10px 12px;background:#fff">
-        <div style="font-size:0.72rem;color:#606770;text-transform:uppercase">shyam961677-techshyam.vercel.app</div>
+        <div style="font-size:0.72rem;color:#606770;text-transform:uppercase">shyamyadav.vercel.app</div>
         <div style="font-size:0.85rem;font-weight:700;color:#1d2129"><?= e($seo['meta_title'] ?? '') ?></div>
         <div style="font-size:0.78rem;color:#606770"><?= e(substr($seo['meta_description'] ?? '', 0, 80)) ?>…</div>
       </div>
