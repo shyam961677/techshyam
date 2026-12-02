@@ -41,9 +41,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
   <meta name="keywords" content="<?= e($seo['meta_keywords']    ?? '') ?>">
   <meta property="og:title" content="<?= e($seo['meta_title'] ?? '') ?>">
   <meta property="og:description" content="<?= e($seo['meta_description'] ?? '') ?>">
-
-  <meta name="google-site-verification" content="UexPQI9MyqaCeYMLExa3KUidnARyQGTE0K2f0n4XFFM" />
-
+  <meta name="google-site-verification" content="Asf78nG5x2ZJLANKYRK4mnwIOs3YiEcl31L-MPmMvso" />
   <meta name="robots" content="index, follow">
   <meta name="author" content="Shyam Yadav">
   <link rel="canonical" href="https://shyammilanyadav.vercel.app/">
