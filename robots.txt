@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
+Disallow: /admin/
+
 Sitemap: https://shyamyadav.vercel.app/sitemap.xml
+
 
