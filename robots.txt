@@ -3,4 +3,4 @@ Allow: /
 
 Disallow: /admin/
 
-Sitemap: https://shyamyadav.vercel.app/sitemap.xml
+Sitemap: https://shyammilanyadav.vercel.app/sitemap.xml

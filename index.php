@@ -46,12 +46,12 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
 
   <meta name="robots" content="index, follow">
   <meta name="author" content="Shyam Yadav">
-  <link rel="canonical" href="https://shyamyadav.vercel.app/">
+  <link rel="canonical" href="https://shyammilanyadav.vercel.app/">
 
   <meta property="og:type" content="website">
 
-  <meta property="og:url" content="https://shyamyadav.vercel.app/">
-  <meta property="og:image" content="https://shyamyadav.vercel.app/assets/images/uploads/shyamyadav.png">
+  <meta property="og:url" content="https://shyammilanyadav.vercel.app/">
+  <meta property="og:image" content="https://shyammilanyadav.vercel.app/assets/images/uploads/shyamyadav.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shyam Yadav | PHP & Laravel Developer">
@@ -68,7 +68,7 @@ $subtitle = htmlspecialchars($profile['subtitle'] ?? 'PHP | Laravel | CodeIgnite
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Shyam Yadav",
-      "url": "https://shyamyadav.vercel.app/",
+      "url": "https://shyammilanyadav.vercel.app/",
       "jobTitle": "PHP and Laravel Developer",
       "address": {
         "@type": "PostalAddress",

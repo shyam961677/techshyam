@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://shyamyadav.vercel.app/</loc>
+        <loc>https://shyammilanyadav.vercel.app/</loc>
     </url>
 
     <url>
-        <loc>https://shyamyadav.vercel.app/blog</loc>
+        <loc>https://shyammilanyadav.vercel.app/blog</loc>
     </url>
 
 
     <url>
-        <loc>https://shyamyadav.vercel.app/blog/actual-blog-slug</loc>
+        <loc>https://shyammilanyadav.vercel.app/blog/actual-blog-slug</loc>
     </url>
 
 </urlset>
